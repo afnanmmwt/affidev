@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Afnan - Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+</head>
+<body>
+   
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+         <!-- Vertical Social Sidebar -->
+    <div class="social-sidebar">
+        <a href="https://github.com/afnanmarwat" class="social-sidebar-link" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/mafnanmarwat" class="social-sidebar-link" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="social-sidebar-link" title="Twitter">
+            <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="social-sidebar-link" title="Dribbble">
+            <i class="fab fa-dribbble"></i>
+        </a>
+    </div>
+
+        <div class="sparks-container" id="sparksContainer"></div>
+        <div class="video-background">
+            <video autoplay muted loop playsinline>
+                <source src="https://cdn.coverr.co/videos/coverr-abstract-digital-technology-background-8523/1080p.mp4" type="video/mp4">
+            </video>
+        </div>
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <p class="greeting">npm i start my career</p>
+            <h1>MUHAMMAD AFNAN</h1>
+           <p class="title">
+  <span class="static-text">Frontend Developer </span>
+  <span class="dynamic-text"></span>
+</p>
+
+            <p class="hero-description">
+               Experienced Front-End Developer specializing in building responsive, scalable, and user-centric web applications using
+ React.js and Next.js. Proficient in state management (Redux Toolkit, Zustand), API integration, and leveraging
+ modern UI frameworks to create seamless digital experiences. Adept at collaborating in
+ Agile environments, delivering clean, modular, and high-quality code for SaaS products and other complex web
+ applications.
+            </p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn">
+                    <i class="fas fa-comments"></i>
+                    Let's Talk
+                </a>
+                <a href="./afnan.pdf" class="btn" download>
+                    <i class="fas fa-download"></i>
+                    Download CV
+                </a>
+            </div>
+        </div>
+        <!-- <div class="scroll-indicator" onclick="scrollToSection('about')">
+            <svg width="30" height="50" viewBox="0 0 30 50">
+                <rect x="5" y="5" width="20" height="40" rx="10" fill="none" stroke="#00ffaa" stroke-width="2"/>
+                <circle cx="15" cy="15" r="3" fill="#00ffaa">
+                    <animate attributeName="cy" from="15" to="30" dur="1.5s" repeatCount="indefinite"/>
+                </circle>
+            </svg>
+        </div> -->
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title scroll-reveal">About Me</h2>
+        <div class="about-content">
+            <div class="about-text scroll-reveal-left">
+                <p>Experienced Frontend Developer specializing in building responsive, scalable, and user-centric web applications using React.js and Next.js. Currently leading the frontend development team at PhpTravels.</p>
+                <p>Proficient in state management, API integration, and leveraging modern UI frameworks to create seamless digital experiences. Skilled at transforming creative designs into pixel-perfect, functional interfaces with a strong focus on performance and maintainability.</p>
+                <p>Passionate about clean code, user experience, and staying at the forefront of web development trends to deliver exceptional products.</p>
+            </div>
+            <div class="stats scroll-reveal-right">
+                <div class="stat-card">
+                    <div class="stat-number">2+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Coffee Consumed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="skills-container">
+            <h2 class="section-title scroll-reveal">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category scroll-reveal">
+                    <h3><i class="fas fa-code"></i> Frontend Development</h3>
+                    <div class="skill-tags">
+                        <span class="tag">React.js</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-category scroll-reveal">
+                    <h3><i class="fas fa-paint-brush"></i> Styling & UI</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Tailwind CSS</span>
+                        <span class="tag">Bootstrap 5</span>
+                        <span class="tag">Sass</span>
+                        <span class="tag">MUI</span>
+                        <span class="tag">Shadcn UI</span>
+                        <span class="tag">Chakra UI</span>
+                    </div>
+                </div>
+                <div class="skill-category scroll-reveal">
+                    <h3><i class="fas fa-project-diagram"></i> State Management</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Redux Toolkit</span>
+                        <span class="tag">Zustand</span>
+                        <span class="tag">Context API</span>
+                        <span class="tag">React Query</span>
+                    </div>
+                </div>
+                <div class="skill-category scroll-reveal">
+                    <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Git/GitHub</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Postman</span>
+                        <span class="tag">Vercel</span>
+                        <span class="tag">cPanel</span>
+                        <span class="tag">Swagger</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <h2 class="section-title scroll-reveal">Work Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item scroll-reveal">
+                <div class="timeline-date">May 2025 – Present</div>
+                <h3 class="timeline-title">Frontend Team Lead</h3>
+                <div class="timeline-company">PhpTravels</div>
+                <ul class="timeline-description">
+                    <li>Leading front-end development team, overseeing feature implementation and UI/UX consistency</li>
+                    <li>Managing deployments across multiple client instances using cPanel and Vercel</li>
+                    <li>Overseeing GitHub repositories and entire build and release process</li>
+                    <li>Training and mentoring multiple trainees in modern React and Next.js</li>
+                    <li>Implementing performance optimization strategies that improved load times by 40%</li>
+                </ul>
+            </div>
+            <div class="timeline-item scroll-reveal">
+                <div class="timeline-date">Jan 2024 – May 2025</div>
+                <h3 class="timeline-title">Frontend Developer</h3>
+                <div class="timeline-company">VeevoTech</div>
+                <ul class="timeline-description">
+                    <li>Contributed to multiple SaaS projects including QueryQ, Spext, and Order Pulse</li>
+                    <li>Developed query automation, notifications, and chat management features</li>
+                    <li>Improved UI/UX consistency with modular, reusable components (MVVM architecture)</li>
+                    <li>Collaborated in Agile teams for scalable frontend architecture</li>
+                    <li>Reduced bug reports by 30% through improved testing and code quality practices</li>
+                </ul>
+            </div>
+            <div class="timeline-item scroll-reveal">
+                <div class="timeline-date">Sep 2022 – March 2023</div>
+                <h3 class="timeline-title">Web Development Intern</h3>
+                <div class="timeline-company">National Center of Artificial Intelligence</div>
+                <ul class="timeline-description">
+                    <li>Gained experience in API development and frontend integration</li>
+                    <li>Explored data visualization techniques for charts and Google Maps</li>
+                    <li>Enhanced database design skills and learned secure authentication</li>
+                    <li>Contributed to an internal dashboard that improved team productivity by 25%</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="projects-container">
+            <h2 class="section-title scroll-reveal">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card scroll-reveal" onclick="openModal('project1')">
+                    <div class="project-image">
+                        <img src="./images/toptiercustomer.png" alt="Top Tier Travels">
+                        <div class="project-overlay">
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Top Tier Travels (Customer Portal)</h3>
+                        <p class="project-description">Architected a comprehensive travel platform with Hotels and Tours modules, featuring advanced search, filtering, dynamic currency conversion, Stripe payment integration, and 50+ language support.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Stripe</span>
+                            <span class="tech-tag">REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+                   <div class="project-card scroll-reveal" onclick="openModal('project2')">
+                    <div class="project-image">
+                        <img src="./images/agentside.png" alt="Top Tier Travels">
+                        <div class="project-overlay">
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Top Tier Travels (Agents Portal)</h3>
+                        <p class="project-description">Each card on the dashboard provides a quick visual summary of key performance indicators that help the agent understand their business progress at a glance. The Total Sales Revenue card highlights the overall revenue generated from all customer bookings, giving the agent an immediate sense of their total earnings. It also includes a comparison indicator (e.g., “+0% vs last month”) that helps track performance trends over time and identify growth or stagnation</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Stripe</span>
+                            <span class="tech-tag">REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal" onclick="openModal('project3')">
+                    <div class="project-image">
+                        <img src="./images//QUERYQ.jpeg" alt="QueryQ">
+                        <div class="project-overlay">
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">QueryQ</h3>
+                        <p class="project-description">Built core modules for centralized business query management with chat filtration, Meta-approved marketing templates, notification system, and query automation.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Context API</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal" onclick="openModal('project4')">
+                    <div class="project-image">
+                        <img src="./images/SPEXT.jpeg" alt="Spext">
+                        <div class="project-overlay">
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Spext</h3>
+                        <p class="project-description">SMS and notification platform for offline networks. Designed catalogue module and implemented advanced data visualization with interactive charts.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Charts.js</span>
+                            <span class="tech-tag">Google Maps</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card scroll-reveal" onclick="openModal('project5')">
+                    <div class="project-image">
+                        <img src="./images/order2.png" alt="Order Management System">
+                        <div class="project-overlay">
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                   
+                    <div class="project-content">
+                        <h3 class="project-title">Orders Management System</h3>
+                        <p class="project-description">I designed and developed the Order Pulse product — a comprehensive business order management system that enables real-time monitoring and verification of customer orders. The product includes an offline voice call integration, allowing businesses to automatically connect with customers to confirm their orders, even without an active internet connection.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Charts.js</span>
+                            <span class="tech-tag">Google Maps</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title scroll-reveal">Services I Offer</h2>
+        <div class="services-container">
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Custom Web Development</h3>
+                    <p class="service-description">
+                        Build modern, scalable web applications from scratch using React.js and Next.js. Pixel-perfect implementation with clean, maintainable code.
+                    </p>
+                    <ul class="service-features">
+                        <li>Single Page Applications (SPA)</li>
+                        <li>Progressive Web Apps (PWA)</li>
+                        <li>E-commerce Platforms</li>
+                        <li>Dashboard & Admin Panels</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="service-title">Figma to React/Next.js</h3>
+                    <p class="service-description">
+                        Transform your Figma designs into fully functional, interactive websites with 100% design accuracy and smooth animations.
+                    </p>
+                    <ul class="service-features">
+                        <li>Pixel-Perfect Conversion</li>
+                        <li>Interactive Prototypes</li>
+                        <li>Component Libraries</li>
+                        <li>Design System Implementation</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">Responsive Design</h3>
+                    <p class="service-description">
+                        Create seamless experiences across all devices. Mobile-first approach ensuring your website looks perfect on every screen size.
+                    </p>
+                    <ul class="service-features">
+                        <li>Mobile-First Development</li>
+                        <li>Cross-Browser Compatibility</li>
+                        <li>Adaptive Layouts</li>
+                        <li>Touch-Optimized UI</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="service-title">SEO Optimization</h3>
+                    <p class="service-description">
+                        Boost your online visibility with SEO-optimized code, semantic HTML, and performance optimization for better search rankings.
+                    </p>
+                    <ul class="service-features">
+                        <li>On-Page SEO</li>
+                        <li>Semantic HTML Structure</li>
+                        <li>Meta Tags & Schema Markup</li>
+                        <li>Performance Optimization</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="service-title">Performance Optimization</h3>
+                    <p class="service-description">
+                        Enhance website speed and performance with code splitting, lazy loading, and optimization techniques for lightning-fast experiences.
+                    </p>
+                    <ul class="service-features">
+                        <li>Core Web Vitals Optimization</li>
+                        <li>Code Splitting & Lazy Loading</li>
+                        <li>Image Optimization</li>
+                        <li>Caching Strategies</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3 class="service-title">API Integration</h3>
+                    <p class="service-description">
+                        Seamlessly integrate third-party APIs, payment gateways, and backend services with robust error handling and state management.
+                    </p>
+                    <ul class="service-features">
+                        <li>RESTful API Integration</li>
+                        <li>Payment Gateway Setup</li>
+                        <li>Third-Party Services</li>
+                        <li>Real-time Data Sync</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-title scroll-reveal">Client Testimonials</h2>
+        <div class="testimonials-container">
+            <div class="testimonials-grid">
+                <div class="testimonial-card scroll-reveal">
+                    <div class="testimonial-content">
+                        Muhammad transformed our outdated travel platform into a modern, responsive application that has increased our conversion rate by 35%. His attention to detail and technical expertise are unmatched.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JD</div>
+                        <div class="author-info">
+                            <h4>John Davis</h4>
+                            <p>CEO, TravelEase</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <div class="testimonial-content">
+                        Working with Afnan was a game-changer for our SaaS product. He not only delivered high-quality code but also provided valuable insights that improved our product architecture and user experience significantly.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <h4>Sarah Mitchell</h4>
+                            <p>Product Manager, VeevoTech</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <div class="testimonial-content">
+                        As a fellow developer, I'm consistently impressed by Afnan's clean code and innovative solutions. He's always willing to share knowledge and help the team grow. A true asset to any development team.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AR</div>
+                        <div class="author-info">
+                            <h4>Ahmed Raza</h4>
+                            <p>Senior Developer, PhpTravels</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+   <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title fade-in">Get In Touch</h2>
+        <div class="contact-content">
+            <p>Have a project in mind or want to discuss potential opportunities? Feel free to reach out!</p>
+            <div class="contact-info">
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Email</h3>
+                        <a href="mailto:afnanmwt975@gmail.com" class="contact-link">afnanmwt975@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>LinkedIn</h3>
+                        <a href="https://linkedin.com/in/mafnanmarwat" class="contact-link">linkedin.com/in/muhammadafnan</a>
+                    </div>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/afnanmarwat" class="contact-link">github.com/afnanmarwat</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="copyright">
+            <p>&copy; 2023 Muhammad Afnan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modals -->
+    <div class="modal" id="project1">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('project1')">&times;</button>
+            <div class="modal-image">
+                <img src="./images/toptiercustomer.png" alt="Top Tier Travels (Customer Side)">
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title">Top Tier Travels</h3>
+                <p class="modal-description">
+                    A comprehensive travel platform that allows users to book hotels and tours worldwide. The platform features advanced search and filtering capabilities, dynamic currency conversion, and supports over 50 languages to cater to a global audience.
+                </p>
+                <div class="modal-features">
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>Advanced hotel and tour search with multiple filters</li>
+                        <li>Real-time availability and dynamic pricing</li>
+                        <li>Secure payment processing with Stripe integration</li>
+                        <li>Multi-language support (50+ languages)</li>
+                        <li>Responsive design for all device sizes</li>
+                        <li>User dashboard for managing bookings and preferences</li>
+                    </ul>
+                </div>
+                <div class="modal-tech">
+                    <h4>Technologies Used</h4>
+                    <div class="tech-list">
+                        <span class="tech-item">Next.js</span>
+                        <span class="tech-item">React</span>
+                        <span class="tech-item">Stripe</span>
+                        <span class="tech-item">REST APIs</span>
+                        <span class="tech-item">Tailwind CSS</span>
+                        <span class="tech-item">TypeScript</span>
+                    </div>
+                </div>
+                <div class="modal-links">
+                    <a href="https://toptier-tr-ef19.vercel.app/" class="modal-link">View Live Demo</a>
+                    <a href="#" class="modal-link">GitHub Repository</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="project2">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('project2')">&times;</button>
+            <div class="modal-image">
+                <img src="./images/agentside.png" alt="Top Tier Travels (Agent Side)">
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title">Top Tier Travels</h3>
+                <p class="modal-description">
+                   Each card on the dashboard provides a quick visual summary of key performance indicators that help the agent understand their business progress at a glance. The Total Sales Revenue card highlights the overall revenue generated from all customer bookings, giving the agent an immediate sense of their total earnings. It also includes a comparison indicator (e.g., “+0% vs last month”) that helps track performance trends over time and identify growth or stagnation.
+                </p>
+                <div class="modal-features">
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>Shows total revenue generated by all bookings</li>
+                        <li>Comparison indicator (+0% vs last month) for performance tracking.</li>
+                        <li>Secure payment processing with Stripe integration</li>
+                        <li>Displays the total earned commission.</li>
+                        <li>Tracks month-over-month growth or decline.</li>
+                        <li>Shows commissions earned through partner bookings.</li>
+                    </ul>
+                </div>
+                <div class="modal-tech">
+                    <h4>Technologies Used</h4>
+                    <div class="tech-list">
+                        <span class="tech-item">Next.js</span>
+                        <span class="tech-item">React</span>
+                        <span class="tech-item">Stripe</span>
+                        <span class="tech-item">REST APIs</span>
+                        <span class="tech-item">Tailwind CSS</span>
+                        <span class="tech-item">TypeScript</span>
+                    </div>
+                </div>
+                <div class="modal-links">
+                    <a href="https://toptier-tr-ef19.vercel.app/" class="modal-link">View Live Demo</a>
+                    <a href="#" class="modal-link">GitHub Repository</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="project3">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('project3')">&times;</button>
+            <div class="modal-image">
+                <img src="./images//QUERYQ.jpeg" alt="QueryQ">
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title">QueryQ</h3>
+                <p class="modal-description">
+                    A centralized business query management system designed to streamline customer communication. The platform includes chat filtration, Meta-approved marketing templates, a robust notification system, and query automation to enhance customer support efficiency.
+                </p>
+                <div class="modal-features">
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>Centralized query management dashboard</li>
+                        <li>Smart chat filtration and categorization</li>
+                        <li>Pre-approved marketing templates compliant with Meta policies</li>
+                        <li>Automated notifications via email and SMS</li>
+                        <li>Query automation for common customer inquiries</li>
+                        <li>Analytics dashboard for tracking support metrics</li>
+                    </ul>
+                </div>
+                <div class="modal-tech">
+                    <h4>Technologies Used</h4>
+                    <div class="tech-list">
+                        <span class="tech-item">React.js</span>
+                        <span class="tech-item">Context API</span>
+                        <span class="tech-item">Tailwind CSS</span>
+                        <span class="tech-item">Node.js</span>
+                        <span class="tech-item">MongoDB</span>
+                        <span class="tech-item">Twilio API</span>
+                    </div>
+                </div>
+                <div class="modal-links">
+                    <a href="https://VeevoTech/queryq" class="modal-link">View Live Demo</a>
+                    <a href="#" class="modal-link">GitHub Repository</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="project4">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('project4')">&times;</button>
+            <div class="modal-image">
+                <img src="./images/Spext.jpeg" alt="Spext">
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title">Spext</h3>
+                <p class="modal-description">
+                    An SMS and notification platform designed for offline networks. The platform includes a comprehensive catalogue module and features advanced data visualization with interactive charts to help businesses analyze their communication metrics.
+                </p>
+                <div class="modal-features">
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>SMS and notification management for offline networks</li>
+                        <li>Interactive product catalogue module</li>
+                        <li>Advanced data visualization with Charts.js</li>
+                        <li>Google Maps integration for location-based services</li>
+                        <li>User-friendly dashboard for campaign management</li>
+                        <li>Real-time analytics and reporting</li>
+                    </ul>
+                </div>
+                <div class="modal-tech">
+                    <h4>Technologies Used</h4>
+                    <div class="tech-list">
+                        <span class="tech-item">React.js</span>
+                        <span class="tech-item">Charts.js</span>
+                        <span class="tech-item">Google Maps API</span>
+                        <span class="tech-item">Express.js</span>
+                        <span class="tech-item">PostgreSQL</span>
+                        <span class="tech-item">Twilio API</span>
+                    </div>
+                </div>
+                <div class="modal-links">
+                    <a href="https://VeevoTech/spext class="modal-link">View Live Demo</a>
+                    <a href="#" class="modal-link">GitHub Repository</a>
+                </div>
+            </div>
+            <script src="script.js"></script>
+        </div>
+    </div>
+  <div class="modal" id="project5">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('project5')">&times;</button>
+            <div class="modal-image">
+                <img src="./images/order2.png" alt="Order Management System">
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title">Order Management System </h3>
+                <p class="modal-description">
+                   I designed and developed the Order Pulse product — a comprehensive business order management system that enables real-time monitoring and verification of customer orders. The product includes an offline voice call integration, allowing businesses to automatically connect with customers to confirm their orders, even without an active internet connection.
+
+As part of the solution, I created an interactive and visually rich dashboard that provides a clear overview of order history through multiple chart types such as pie, line, and doughnut charts. This dashboard allows users to analyze sales patterns, order trends, and business performance at a glance.
+                </p>
+                <div class="modal-features">
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>Developed complete Order Pulse Product includes offline Voice Call to monitor and confirm Business Order from the
+ customers</li>
+                        <li> Design and Developed interactive Dashboard for plotting orders History on different charts like pie , line , doughnut
+ charts</li>
+                        <li>Implemented import and export functionality via EXCEL and PDF</li>
+                        <li>Implemented different filter like data range , monthly , yearly and weekly for fetcustomers and orders</li>
+                      
+                    </ul>
+                </div>
+                <div class="modal-tech">
+                    <h4>Technologies Used</h4>
+                    <div class="tech-list">
+                        <span class="tech-item">React.js</span>
+                        <span class="tech-item">Context API</span>
+                        <span class="tech-item">Tailwind CSS</span>
+                        <span class="tech-item">Node.js</span>
+                        <span class="tech-item">MongoDB</span>
+                        <span class="tech-item">Twilio API</span>
+                    </div>
+                </div>
+                <div class="modal-links">
+                    <a href="https://afnan-ordersystem.vercel.app/" class="modal-link">View Live Demo</a>
+                    <a href="#" class="modal-link">GitHub Repository</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+{
+  "hero": {
+    "name": "Muhammad Afnan",
+    "role": "Frontend Developer",
+    "description": "I craft responsive, scalable, and user-friendly web apps using modern technologies like React.js and Next.js.",
+    "skills": ["Next.js", "React.js", "Tailwind CSS", "Redux Toolkit", "Zustand", "React Query", "Framer Motion", "Figma to React"],
+    "socials": {
+      "github": "#",
+      "linkedin": "#",
+      "twitter": "#",
+      "dribbble": "#"
+    }
+  },
+
+  "about": {
+    "title": "About Me",
+    "paragraphs": [
+      "I’m a passionate Frontend Developer with 2 years of experience creating user-focused applications.",
+      "I love writing clean, maintainable code and transforming ideas into interactive digital experiences."
+    ],
+    "image": "https://via.placeholder.com/300x300"
+  },
+
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "company": "Top Tier Travel",
+        "role": "Frontend Developer",
+        "duration": "2023 - Present",
+        "description": "Developed scalable UI and integrated booking APIs for a modern travel platform."
+      },
+      {
+        "company": "QueryQ",
+        "role": "React Developer",
+        "duration": "2022 - 2023",
+        "description": "Built dynamic query management dashboards with smooth data visualization."
+      }
+    ]
+  },
+
+  "services": {
+    "title": "Services",
+    "items": [
+      { "icon": "fa-code", "name": "Web Development", "desc": "Building modern, fast, and responsive websites." },
+      { "icon": "fa-paint-brush", "name": "UI/UX Design", "desc": "Designing elegant interfaces that users love." },
+      { "icon": "fa-mobile-alt", "name": "Responsive Design", "desc": "Ensuring flawless performance on all devices." }
+    ]
+  },
+
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "title": "Top Tier Travels",
+        "description": "A full-featured travel platform with hotel booking, packages, and payments.",
+        "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800",
+        "tech": ["Next.js", "React", "Stripe", "Tailwind CSS"]
+      },
+      {
+        "title": "QueryQ",
+        "description": "Smart query management system with dynamic dashboards.",
+        "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800",
+        "tech": ["React.js", "Context API", "CSS"]
+      }
+    ]
+  },
+
+  "testimonials": {
+    "title": "Testimonials",
+    "items": [
+      {
+        "name": "Sarah Johnson",
+        "feedback": "Afnan is a talented developer! His attention to detail and design sense make projects stand out.",
+        "role": "Product Manager"
+      },
+      {
+        "name": "John Williams",
+        "feedback": "Working with Afnan was smooth and professional. He delivers exactly what you envision.",
+        "role": "CEO, VisionTech"
+      }
+    ]
+  },
+
+  "contact": {
+    "title": "Contact Me",
+    "description": "Let’s collaborate or discuss your next project!",
+    "email": "afnan@example.com",
+    "phone": "+92 300 0000000"
+  },
+
+  "footer": {
+    "text": "© 2025 Muhammad Afnan. All rights reserved."
+  }
+}
