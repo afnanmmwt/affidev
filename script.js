@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Framer Motion",
     "Figma to React"
   ];
-
+// console.log("Words for typing effect:", words);
   let wordIndex = 0;
   let letterIndex = 0;
   let currentWord = "";
@@ -19,11 +19,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function typeEffect() {
     currentWord = words[wordIndex];
-    
+
     if (!deleting) {
       dynamicText.textContent = currentWord.substring(0, letterIndex + 1);
       letterIndex++;
-      
+
       if (letterIndex === currentWord.length) {
         deleting = true;
         setTimeout(typeEffect, 1500); // pause before deleting
@@ -32,13 +32,13 @@ document.addEventListener("DOMContentLoaded", () => {
     } else {
       dynamicText.textContent = currentWord.substring(0, letterIndex - 1);
       letterIndex--;
-      
+
       if (letterIndex === 0) {
         deleting = false;
         wordIndex = (wordIndex + 1) % words.length;
       }
     }
-    
+
     const speed = deleting ? 60 : 120;
     setTimeout(typeEffect, speed);
   }
@@ -51,7 +51,7 @@ document.addEventListener("DOMContentLoaded", () => {
         function createSparks() {
             const container = document.getElementById('sparksContainer');
             const sparkCount = 50;
-            
+
             for (let i = 0; i < sparkCount; i++) {
                 const spark = document.createElement('div');
                 spark.className = 'spark';
@@ -65,18 +65,18 @@ document.addEventListener("DOMContentLoaded", () => {
         // Particle background effect
         document.addEventListener('DOMContentLoaded', function() {
             createSparks();
-            
+
             const canvas = document.getElementById('particleCanvas');
             const ctx = canvas.getContext('2d');
-            
+
             function setCanvasSize() {
                 canvas.width = window.innerWidth;
                 canvas.height = window.innerHeight;
             }
-            
+
             setCanvasSize();
             window.addEventListener('resize', setCanvasSize);
-            
+
             class Particle {
                 constructor() {
                     this.x = Math.random() * canvas.width;
@@ -86,15 +86,15 @@ document.addEventListener("DOMContentLoaded", () => {
                     this.speedY = Math.random() * 0.5 - 0.25;
                     this.color = `rgba(0, 255, 170, ${Math.random() * 0.3})`;
                 }
-                
+
                 update() {
                     this.x += this.speedX;
                     this.y += this.speedY;
-                    
+
                     if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
                     if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
                 }
-                
+
                 draw() {
                     ctx.fillStyle = this.color;
                     ctx.beginPath();
@@ -102,26 +102,26 @@ document.addEventListener("DOMContentLoaded", () => {
                     ctx.fill();
                 }
             }
-            
+
             let particles = [];
             const particleCount = 150;
-            
+
             for (let i = 0; i < particleCount; i++) {
                 particles.push(new Particle());
             }
-            
+
             function animate() {
                 ctx.clearRect(0, 0, canvas.width, canvas.height);
-                
+
                 for (let i = 0; i < particles.length; i++) {
                     particles[i].update();
                     particles[i].draw();
-                    
+
                     for (let j = i + 1; j < particles.length; j++) {
                         const dx = particles[i].x - particles[j].x;
                         const dy = particles[i].y - particles[j].y;
                         const distance = Math.sqrt(dx * dx + dy * dy);
-                        
+
                         if (distance < 100) {
                             ctx.strokeStyle = `rgba(0, 255, 190, ${5 * (0.5 - distance / 100)})`;
                             ctx.lineWidth = 0.5;
@@ -132,10 +132,10 @@ document.addEventListener("DOMContentLoaded", () => {
                         }
                     }
                 }
-                
+
                 requestAnimationFrame(animate);
             }
-            
+
             animate();
         });
 
@@ -195,4 +195,3 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             });
         });
-    
